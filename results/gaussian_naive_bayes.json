@@ -1,0 +1,32 @@
+{
+  "model": "Gaussian Naive Bayes",
+  "family": "probabilistic",
+  "config": "Pipeline(steps=[('simpleimputer', SimpleImputer(strategy='median')),\n                ('standardscaler', StandardScaler()),\n                ('gaussiannb', GaussianNB())])",
+  "cv_macro_f1": 0.7371910782016352,
+  "cv_fold_scores": [
+    0.7389328619041038,
+    0.7332432509540237,
+    0.7393971217467781
+  ],
+  "training_and_cv_seconds": 0.4144819370001187,
+  "accuracy": 0.794121747616807,
+  "macro_f1": 0.729066981861797,
+  "precision": 0.4400010085983005,
+  "recall": 0.9248463006147976,
+  "log_loss": 0.8848916937057401,
+  "top1_accuracy": 0.771527160558373,
+  "candidate_miss_rate": 0.013541067600773782,
+  "adjacent_direct_continuity": 0.8875346550190929,
+  "inference_seconds": 0.02807414000017161,
+  "tested_observations": 19127,
+  "confusion_matrix": [
+    [
+      73685,
+      22209
+    ],
+    [
+      1418,
+      17450
+    ]
+  ]
+}

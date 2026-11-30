@@ -1,0 +1,192 @@
+[
+  {
+    "trip": "00000000",
+    "raw": {
+      "accuracy": 0.9212944466640032,
+      "direct_continuity": 0.9556354916067147,
+      "assessed": 2503,
+      "sequence_exact": false
+    },
+    "decoded": {
+      "accuracy": 0.926887734718338,
+      "direct_continuity": 0.9800159872102319,
+      "assessed": 2503,
+      "sequence_exact": false
+    },
+    "decoder": {
+      "resets": 10,
+      "observations": 2503
+    }
+  },
+  {
+    "trip": "00000007",
+    "raw": {
+      "accuracy": 0.9254062038404727,
+      "direct_continuity": 0.991869918699187,
+      "assessed": 1354,
+      "sequence_exact": false
+    },
+    "decoded": {
+      "accuracy": 0.844903988183161,
+      "direct_continuity": 0.9933481152993349,
+      "assessed": 1354,
+      "sequence_exact": false
+    },
+    "decoder": {
+      "resets": 7,
+      "observations": 1354
+    }
+  },
+  {
+    "trip": "00000009",
+    "raw": {
+      "accuracy": 0.8245948522402288,
+      "direct_continuity": 0.8463740458015268,
+      "assessed": 1049,
+      "sequence_exact": false
+    },
+    "decoded": {
+      "accuracy": 0.8636796949475691,
+      "direct_continuity": 0.9045801526717557,
+      "assessed": 1049,
+      "sequence_exact": false
+    },
+    "decoder": {
+      "resets": 1,
+      "observations": 1049
+    }
+  },
+  {
+    "trip": "00000040",
+    "raw": {
+      "accuracy": 0.879465776293823,
+      "direct_continuity": 0.948563794255177,
+      "assessed": 2995,
+      "sequence_exact": false
+    },
+    "decoded": {
+      "accuracy": 0.8070116861435727,
+      "direct_continuity": 0.9736138944555778,
+      "assessed": 2995,
+      "sequence_exact": false
+    },
+    "decoder": {
+      "resets": 6,
+      "observations": 2995
+    }
+  },
+  {
+    "trip": "00000052",
+    "raw": {
+      "accuracy": 0.9236641221374046,
+      "direct_continuity": 0.9272030651340997,
+      "assessed": 262,
+      "sequence_exact": false
+    },
+    "decoded": {
+      "accuracy": 0.9885496183206107,
+      "direct_continuity": 0.9693486590038314,
+      "assessed": 262,
+      "sequence_exact": false
+    },
+    "decoder": {
+      "resets": 0,
+      "observations": 262
+    }
+  },
+  {
+    "trip": "00000056",
+    "raw": {
+      "accuracy": 0.8198726114649681,
+      "direct_continuity": 0.8663128632802628,
+      "assessed": 3925,
+      "sequence_exact": false
+    },
+    "decoded": {
+      "accuracy": 0.8471337579617835,
+      "direct_continuity": 0.9471822087439979,
+      "assessed": 3925,
+      "sequence_exact": false
+    },
+    "decoder": {
+      "resets": 21,
+      "observations": 3958
+    }
+  },
+  {
+    "trip": "00000065",
+    "raw": {
+      "accuracy": 0.8177083333333334,
+      "direct_continuity": 0.8878748370273793,
+      "assessed": 768,
+      "sequence_exact": false
+    },
+    "decoded": {
+      "accuracy": 0.6953125,
+      "direct_continuity": 0.954367666232073,
+      "assessed": 768,
+      "sequence_exact": false
+    },
+    "decoder": {
+      "resets": 6,
+      "observations": 768
+    }
+  },
+  {
+    "trip": "00000076",
+    "raw": {
+      "accuracy": 0.7839838492597577,
+      "direct_continuity": 0.8316498316498316,
+      "assessed": 1486,
+      "sequence_exact": false
+    },
+    "decoded": {
+      "accuracy": 0.8156123822341858,
+      "direct_continuity": 0.9050505050505051,
+      "assessed": 1486,
+      "sequence_exact": false
+    },
+    "decoder": {
+      "resets": 12,
+      "observations": 1486
+    }
+  },
+  {
+    "trip": "00000077",
+    "raw": {
+      "accuracy": 0.617744822296088,
+      "direct_continuity": 0.8941176470588236,
+      "assessed": 3911,
+      "sequence_exact": false
+    },
+    "decoded": {
+      "accuracy": 0.5760675019176681,
+      "direct_continuity": 0.9386189258312021,
+      "assessed": 3911,
+      "sequence_exact": false
+    },
+    "decoder": {
+      "resets": 11,
+      "observations": 3911
+    }
+  },
+  {
+    "trip": "00000091",
+    "raw": {
+      "accuracy": 0.799771167048055,
+      "direct_continuity": 0.8407789232531501,
+      "assessed": 874,
+      "sequence_exact": false
+    },
+    "decoded": {
+      "accuracy": 0.8226544622425629,
+      "direct_continuity": 0.9095074455899198,
+      "assessed": 874,
+      "sequence_exact": false
+    },
+    "decoder": {
+      "resets": 3,
+      "observations": 874
+    }
+  }
+]

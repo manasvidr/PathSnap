@@ -1,0 +1,32 @@
+{
+  "model": "Logistic Regression",
+  "family": "linear",
+  "config": "Pipeline(steps=[('simpleimputer', SimpleImputer(strategy='median')),\n                ('standardscaler', StandardScaler()),\n                ('logisticregression',\n                 LogisticRegression(class_weight='balanced', max_iter=350,\n                                    random_state=43))])",
+  "cv_macro_f1": 0.8089171261051681,
+  "cv_fold_scores": [
+    0.801226762053504,
+    0.8201480099633941,
+    0.8053766062986061
+  ],
+  "training_and_cv_seconds": 0.5637920910000958,
+  "accuracy": 0.8684756278210557,
+  "macro_f1": 0.8036942331295276,
+  "precision": 0.5629671649759743,
+  "recall": 0.8941594233623066,
+  "log_loss": 0.2935318309275854,
+  "top1_accuracy": 0.7964657290740838,
+  "candidate_miss_rate": 0.013541067600773782,
+  "adjacent_direct_continuity": 0.8910393890254747,
+  "inference_seconds": 0.013905451000255198,
+  "tested_observations": 19127,
+  "confusion_matrix": [
+    [
+      82797,
+      13097
+    ],
+    [
+      1997,
+      16871
+    ]
+  ]
+}

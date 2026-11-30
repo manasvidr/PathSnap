@@ -1,0 +1,32 @@
+{
+  "model": "Histogram Gradient Boosting",
+  "family": "boosting",
+  "config": "HistGradientBoostingClassifier(l2_regularization=1.0, learning_rate=0.07,\n                               max_depth=8, max_iter=90, max_leaf_nodes=25,\n                               random_state=43)",
+  "cv_macro_f1": 0.8899520024085364,
+  "cv_fold_scores": [
+    0.872217558102202,
+    0.9134903728348076,
+    0.8841480762885996
+  ],
+  "training_and_cv_seconds": 2.225958490999801,
+  "accuracy": 0.9361896795106394,
+  "macro_f1": 0.8834695338202991,
+  "precision": 0.8086403250815377,
+  "recall": 0.8015687937248251,
+  "log_loss": 0.15881393043109635,
+  "top1_accuracy": 0.806765305588958,
+  "candidate_miss_rate": 0.013541067600773782,
+  "adjacent_direct_continuity": 0.9018674478213109,
+  "inference_seconds": 0.216689240000278,
+  "tested_observations": 19127,
+  "confusion_matrix": [
+    [
+      92315,
+      3579
+    ],
+    [
+      3744,
+      15124
+    ]
+  ]
+}

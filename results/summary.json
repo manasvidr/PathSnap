@@ -1,0 +1,424 @@
+{
+  "experiment_kind": "actual training and evaluation on user-provided student train/test partitions",
+  "data_origin": "Student folder(1).zip",
+  "model": "Histogram Gradient Boosting",
+  "base_results": [
+    {
+      "model": "Logistic Regression",
+      "family": "linear",
+      "config": "Pipeline(steps=[('simpleimputer', SimpleImputer(strategy='median')),\n                ('standardscaler', StandardScaler()),\n                ('logisticregression',\n                 LogisticRegression(class_weight='balanced', max_iter=350,\n                                    random_state=43))])",
+      "cv_macro_f1": 0.8089171261051681,
+      "cv_fold_scores": [
+        0.801226762053504,
+        0.8201480099633941,
+        0.8053766062986061
+      ],
+      "training_and_cv_seconds": 0.5637920910000958,
+      "accuracy": 0.8684756278210557,
+      "macro_f1": 0.8036942331295276,
+      "precision": 0.5629671649759743,
+      "recall": 0.8941594233623066,
+      "log_loss": 0.2935318309275854,
+      "top1_accuracy": 0.7964657290740838,
+      "candidate_miss_rate": 0.013541067600773782,
+      "adjacent_direct_continuity": 0.8910393890254747,
+      "inference_seconds": 0.013905451000255198,
+      "tested_observations": 19127,
+      "confusion_matrix": [
+        [
+          82797,
+          13097
+        ],
+        [
+          1997,
+          16871
+        ]
+      ]
+    },
+    {
+      "model": "Gaussian Naive Bayes",
+      "family": "probabilistic",
+      "config": "Pipeline(steps=[('simpleimputer', SimpleImputer(strategy='median')),\n                ('standardscaler', StandardScaler()),\n                ('gaussiannb', GaussianNB())])",
+      "cv_macro_f1": 0.7371910782016352,
+      "cv_fold_scores": [
+        0.7389328619041038,
+        0.7332432509540237,
+        0.7393971217467781
+      ],
+      "training_and_cv_seconds": 0.4144819370001187,
+      "accuracy": 0.794121747616807,
+      "macro_f1": 0.729066981861797,
+      "precision": 0.4400010085983005,
+      "recall": 0.9248463006147976,
+      "log_loss": 0.8848916937057401,
+      "top1_accuracy": 0.771527160558373,
+      "candidate_miss_rate": 0.013541067600773782,
+      "adjacent_direct_continuity": 0.8875346550190929,
+      "inference_seconds": 0.02807414000017161,
+      "tested_observations": 19127,
+      "confusion_matrix": [
+        [
+          73685,
+          22209
+        ],
+        [
+          1418,
+          17450
+        ]
+      ]
+    },
+    {
+      "model": "Decision Tree",
+      "family": "tree",
+      "config": "DecisionTreeClassifier(class_weight='balanced', min_samples_leaf=12,\n                       random_state=43)",
+      "cv_macro_f1": 0.846430321748525,
+      "cv_fold_scores": [
+        0.8277502973817504,
+        0.8687646705522777,
+        0.8427759973115467
+      ],
+      "training_and_cv_seconds": 1.7625839689999339,
+      "accuracy": 0.8988253951656472,
+      "macro_f1": 0.8401676260453083,
+      "precision": 0.6375943271017406,
+      "recall": 0.8911384354462583,
+      "log_loss": 0.4919127537522304,
+      "top1_accuracy": 0.7918126209023892,
+      "candidate_miss_rate": 0.013541067600773782,
+      "adjacent_direct_continuity": 0.8848668724172203,
+      "inference_seconds": 0.008802919999425285,
+      "tested_observations": 19127,
+      "confusion_matrix": [
+        [
+          86337,
+          9557
+        ],
+        [
+          2054,
+          16814
+        ]
+      ]
+    },
+    {
+      "model": "Random Forest",
+      "family": "ensemble",
+      "config": "RandomForestClassifier(class_weight='balanced_subsample', max_depth=16,\n                       min_samples_leaf=3, n_estimators=65, n_jobs=-1,\n                       random_state=43)",
+      "cv_macro_f1": 0.8876413043103026,
+      "cv_fold_scores": [
+        0.8686533484626826,
+        0.9112544618102151,
+        0.8830161026580103
+      ],
+      "training_and_cv_seconds": 6.853001843999891,
+      "accuracy": 0.9277025496244401,
+      "macro_f1": 0.877689736700956,
+      "precision": 0.7348171842374162,
+      "recall": 0.8766164935340258,
+      "log_loss": 0.19186068540587742,
+      "top1_accuracy": 0.8054059706174518,
+      "candidate_miss_rate": 0.013541067600773782,
+      "adjacent_direct_continuity": 0.8990427368310927,
+      "inference_seconds": 0.2867345690001457,
+      "tested_observations": 19127,
+      "confusion_matrix": [
+        [
+          89925,
+          5969
+        ],
+        [
+          2328,
+          16540
+        ]
+      ]
+    },
+    {
+      "model": "Histogram Gradient Boosting",
+      "family": "boosting",
+      "config": "HistGradientBoostingClassifier(l2_regularization=1.0, learning_rate=0.07,\n                               max_depth=8, max_iter=90, max_leaf_nodes=25,\n                               random_state=43)",
+      "cv_macro_f1": 0.8899520024085364,
+      "cv_fold_scores": [
+        0.872217558102202,
+        0.9134903728348076,
+        0.8841480762885996
+      ],
+      "training_and_cv_seconds": 2.225958490999801,
+      "accuracy": 0.9361896795106394,
+      "macro_f1": 0.8834695338202991,
+      "precision": 0.8086403250815377,
+      "recall": 0.8015687937248251,
+      "log_loss": 0.15881393043109635,
+      "top1_accuracy": 0.806765305588958,
+      "candidate_miss_rate": 0.013541067600773782,
+      "adjacent_direct_continuity": 0.9018674478213109,
+      "inference_seconds": 0.216689240000278,
+      "tested_observations": 19127,
+      "confusion_matrix": [
+        [
+          92315,
+          3579
+        ],
+        [
+          3744,
+          15124
+        ]
+      ]
+    }
+  ],
+  "optimisation": {
+    "model": "Histogram Gradient Boosting",
+    "selection_rule": "chosen from base-model 3-fold group CV",
+    "optimisation": "Optuna TPE Bayesian search; mean trip-grouped candidate binary macro-F1",
+    "search_trials": 8,
+    "best_cv_macro_f1": 0.8896359840635576,
+    "selected_params": {
+      "learning_rate": 0.10641583749108179,
+      "max_leaf_nodes": 23,
+      "l2_regularization": 1.6150593059496638
+    },
+    "baseline_cv_macro_f1": 0.8899520024085364,
+    "baseline_cv_fold_scores": [
+      0.872217558102202,
+      0.9134903728348076,
+      0.8841480762885996
+    ],
+    "baseline_student": {
+      "accuracy": 0.9361896795106394,
+      "macro_f1": 0.8834695338202991,
+      "precision": 0.8086403250815377,
+      "recall": 0.8015687937248251,
+      "log_loss": 0.15881393043109635,
+      "top1_accuracy": 0.806765305588958,
+      "candidate_miss_rate": 0.013541067600773782,
+      "adjacent_direct_continuity": 0.9018674478213109,
+      "inference_seconds": 0.2101240229992527,
+      "tested_observations": 19127,
+      "confusion_matrix": [
+        [
+          92315,
+          3579
+        ],
+        [
+          3744,
+          15124
+        ]
+      ]
+    },
+    "tuned_student": {
+      "accuracy": 0.9360676879106324,
+      "macro_f1": 0.8832567487232476,
+      "precision": 0.8082001389854065,
+      "recall": 0.8013037947848208,
+      "log_loss": 0.15960522100490523,
+      "top1_accuracy": 0.8065038950175145,
+      "candidate_miss_rate": 0.013541067600773782,
+      "adjacent_direct_continuity": 0.9019720667468745,
+      "inference_seconds": 0.1803034080000998,
+      "tested_observations": 19127,
+      "confusion_matrix": [
+        [
+          92306,
+          3588
+        ],
+        [
+          3749,
+          15119
+        ]
+      ]
+    },
+    "elapsed_seconds": 11.610631380999848
+  },
+  "student_hmm": [
+    {
+      "trip": "00000000",
+      "raw": {
+        "accuracy": 0.9212944466640032,
+        "direct_continuity": 0.9556354916067147,
+        "assessed": 2503,
+        "sequence_exact": false
+      },
+      "decoded": {
+        "accuracy": 0.926887734718338,
+        "direct_continuity": 0.9800159872102319,
+        "assessed": 2503,
+        "sequence_exact": false
+      },
+      "decoder": {
+        "resets": 10,
+        "observations": 2503
+      }
+    },
+    {
+      "trip": "00000007",
+      "raw": {
+        "accuracy": 0.9254062038404727,
+        "direct_continuity": 0.991869918699187,
+        "assessed": 1354,
+        "sequence_exact": false
+      },
+      "decoded": {
+        "accuracy": 0.844903988183161,
+        "direct_continuity": 0.9933481152993349,
+        "assessed": 1354,
+        "sequence_exact": false
+      },
+      "decoder": {
+        "resets": 7,
+        "observations": 1354
+      }
+    },
+    {
+      "trip": "00000009",
+      "raw": {
+        "accuracy": 0.8245948522402288,
+        "direct_continuity": 0.8463740458015268,
+        "assessed": 1049,
+        "sequence_exact": false
+      },
+      "decoded": {
+        "accuracy": 0.8636796949475691,
+        "direct_continuity": 0.9045801526717557,
+        "assessed": 1049,
+        "sequence_exact": false
+      },
+      "decoder": {
+        "resets": 1,
+        "observations": 1049
+      }
+    },
+    {
+      "trip": "00000040",
+      "raw": {
+        "accuracy": 0.879465776293823,
+        "direct_continuity": 0.948563794255177,
+        "assessed": 2995,
+        "sequence_exact": false
+      },
+      "decoded": {
+        "accuracy": 0.8070116861435727,
+        "direct_continuity": 0.9736138944555778,
+        "assessed": 2995,
+        "sequence_exact": false
+      },
+      "decoder": {
+        "resets": 6,
+        "observations": 2995
+      }
+    },
+    {
+      "trip": "00000052",
+      "raw": {
+        "accuracy": 0.9236641221374046,
+        "direct_continuity": 0.9272030651340997,
+        "assessed": 262,
+        "sequence_exact": false
+      },
+      "decoded": {
+        "accuracy": 0.9885496183206107,
+        "direct_continuity": 0.9693486590038314,
+        "assessed": 262,
+        "sequence_exact": false
+      },
+      "decoder": {
+        "resets": 0,
+        "observations": 262
+      }
+    },
+    {
+      "trip": "00000056",
+      "raw": {
+        "accuracy": 0.8198726114649681,
+        "direct_continuity": 0.8663128632802628,
+        "assessed": 3925,
+        "sequence_exact": false
+      },
+      "decoded": {
+        "accuracy": 0.8471337579617835,
+        "direct_continuity": 0.9471822087439979,
+        "assessed": 3925,
+        "sequence_exact": false
+      },
+      "decoder": {
+        "resets": 21,
+        "observations": 3958
+      }
+    },
+    {
+      "trip": "00000065",
+      "raw": {
+        "accuracy": 0.8177083333333334,
+        "direct_continuity": 0.8878748370273793,
+        "assessed": 768,
+        "sequence_exact": false
+      },
+      "decoded": {
+        "accuracy": 0.6953125,
+        "direct_continuity": 0.954367666232073,
+        "assessed": 768,
+        "sequence_exact": false
+      },
+      "decoder": {
+        "resets": 6,
+        "observations": 768
+      }
+    },
+    {
+      "trip": "00000076",
+      "raw": {
+        "accuracy": 0.7839838492597577,
+        "direct_continuity": 0.8316498316498316,
+        "assessed": 1486,
+        "sequence_exact": false
+      },
+      "decoded": {
+        "accuracy": 0.8156123822341858,
+        "direct_continuity": 0.9050505050505051,
+        "assessed": 1486,
+        "sequence_exact": false
+      },
+      "decoder": {
+        "resets": 12,
+        "observations": 1486
+      }
+    },
+    {
+      "trip": "00000077",
+      "raw": {
+        "accuracy": 0.617744822296088,
+        "direct_continuity": 0.8941176470588236,
+        "assessed": 3911,
+        "sequence_exact": false
+      },
+      "decoded": {
+        "accuracy": 0.5760675019176681,
+        "direct_continuity": 0.9386189258312021,
+        "assessed": 3911,
+        "sequence_exact": false
+      },
+      "decoder": {
+        "resets": 11,
+        "observations": 3911
+      }
+    },
+    {
+      "trip": "00000091",
+      "raw": {
+        "accuracy": 0.799771167048055,
+        "direct_continuity": 0.8407789232531501,
+        "assessed": 874,
+        "sequence_exact": false
+      },
+      "decoded": {
+        "accuracy": 0.8226544622425629,
+        "direct_continuity": 0.9095074455899198,
+        "assessed": 874,
+        "sequence_exact": false
+      },
+      "decoder": {
+        "resets": 3,
+        "observations": 874
+      }
+    }
+  ],
+  "mean_classifier_pointwise_accuracy": 0.8313506184578134,
+  "mean_hmm_pointwise_accuracy": 0.8187813326669453
+}

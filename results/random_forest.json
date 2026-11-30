@@ -1,0 +1,32 @@
+{
+  "model": "Random Forest",
+  "family": "ensemble",
+  "config": "RandomForestClassifier(class_weight='balanced_subsample', max_depth=16,\n                       min_samples_leaf=3, n_estimators=65, n_jobs=-1,\n                       random_state=43)",
+  "cv_macro_f1": 0.8876413043103026,
+  "cv_fold_scores": [
+    0.8686533484626826,
+    0.9112544618102151,
+    0.8830161026580103
+  ],
+  "training_and_cv_seconds": 6.853001843999891,
+  "accuracy": 0.9277025496244401,
+  "macro_f1": 0.877689736700956,
+  "precision": 0.7348171842374162,
+  "recall": 0.8766164935340258,
+  "log_loss": 0.19186068540587742,
+  "top1_accuracy": 0.8054059706174518,
+  "candidate_miss_rate": 0.013541067600773782,
+  "adjacent_direct_continuity": 0.8990427368310927,
+  "inference_seconds": 0.2867345690001457,
+  "tested_observations": 19127,
+  "confusion_matrix": [
+    [
+      89925,
+      5969
+    ],
+    [
+      2328,
+      16540
+    ]
+  ]
+}

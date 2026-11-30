@@ -1,0 +1,185 @@
+{
+  "selection_criterion": "highest group-CV binary candidate macro F1",
+  "train_rows": 65760,
+  "train_positive": 10710,
+  "train_trips": 80,
+  "student_trips": 10,
+  "selected_model": "Histogram Gradient Boosting",
+  "records": [
+    {
+      "model": "Logistic Regression",
+      "family": "linear",
+      "config": "Pipeline(steps=[('simpleimputer', SimpleImputer(strategy='median')),\n                ('standardscaler', StandardScaler()),\n                ('logisticregression',\n                 LogisticRegression(class_weight='balanced', max_iter=350,\n                                    random_state=43))])",
+      "cv_macro_f1": 0.8089171261051681,
+      "cv_fold_scores": [
+        0.801226762053504,
+        0.8201480099633941,
+        0.8053766062986061
+      ],
+      "training_and_cv_seconds": 0.5637920910000958,
+      "accuracy": 0.8684756278210557,
+      "macro_f1": 0.8036942331295276,
+      "precision": 0.5629671649759743,
+      "recall": 0.8941594233623066,
+      "log_loss": 0.2935318309275854,
+      "top1_accuracy": 0.7964657290740838,
+      "candidate_miss_rate": 0.013541067600773782,
+      "adjacent_direct_continuity": 0.8910393890254747,
+      "inference_seconds": 0.013905451000255198,
+      "tested_observations": 19127,
+      "confusion_matrix": [
+        [
+          82797,
+          13097
+        ],
+        [
+          1997,
+          16871
+        ]
+      ]
+    },
+    {
+      "model": "Gaussian Naive Bayes",
+      "family": "probabilistic",
+      "config": "Pipeline(steps=[('simpleimputer', SimpleImputer(strategy='median')),\n                ('standardscaler', StandardScaler()),\n                ('gaussiannb', GaussianNB())])",
+      "cv_macro_f1": 0.7371910782016352,
+      "cv_fold_scores": [
+        0.7389328619041038,
+        0.7332432509540237,
+        0.7393971217467781
+      ],
+      "training_and_cv_seconds": 0.4144819370001187,
+      "accuracy": 0.794121747616807,
+      "macro_f1": 0.729066981861797,
+      "precision": 0.4400010085983005,
+      "recall": 0.9248463006147976,
+      "log_loss": 0.8848916937057401,
+      "top1_accuracy": 0.771527160558373,
+      "candidate_miss_rate": 0.013541067600773782,
+      "adjacent_direct_continuity": 0.8875346550190929,
+      "inference_seconds": 0.02807414000017161,
+      "tested_observations": 19127,
+      "confusion_matrix": [
+        [
+          73685,
+          22209
+        ],
+        [
+          1418,
+          17450
+        ]
+      ]
+    },
+    {
+      "model": "Decision Tree",
+      "family": "tree",
+      "config": "DecisionTreeClassifier(class_weight='balanced', min_samples_leaf=12,\n                       random_state=43)",
+      "cv_macro_f1": 0.846430321748525,
+      "cv_fold_scores": [
+        0.8277502973817504,
+        0.8687646705522777,
+        0.8427759973115467
+      ],
+      "training_and_cv_seconds": 1.7625839689999339,
+      "accuracy": 0.8988253951656472,
+      "macro_f1": 0.8401676260453083,
+      "precision": 0.6375943271017406,
+      "recall": 0.8911384354462583,
+      "log_loss": 0.4919127537522304,
+      "top1_accuracy": 0.7918126209023892,
+      "candidate_miss_rate": 0.013541067600773782,
+      "adjacent_direct_continuity": 0.8848668724172203,
+      "inference_seconds": 0.008802919999425285,
+      "tested_observations": 19127,
+      "confusion_matrix": [
+        [
+          86337,
+          9557
+        ],
+        [
+          2054,
+          16814
+        ]
+      ]
+    },
+    {
+      "model": "Random Forest",
+      "family": "ensemble",
+      "config": "RandomForestClassifier(class_weight='balanced_subsample', max_depth=16,\n                       min_samples_leaf=3, n_estimators=65, n_jobs=-1,\n                       random_state=43)",
+      "cv_macro_f1": 0.8876413043103026,
+      "cv_fold_scores": [
+        0.8686533484626826,
+        0.9112544618102151,
+        0.8830161026580103
+      ],
+      "training_and_cv_seconds": 6.853001843999891,
+      "accuracy": 0.9277025496244401,
+      "macro_f1": 0.877689736700956,
+      "precision": 0.7348171842374162,
+      "recall": 0.8766164935340258,
+      "log_loss": 0.19186068540587742,
+      "top1_accuracy": 0.8054059706174518,
+      "candidate_miss_rate": 0.013541067600773782,
+      "adjacent_direct_continuity": 0.8990427368310927,
+      "inference_seconds": 0.2867345690001457,
+      "tested_observations": 19127,
+      "confusion_matrix": [
+        [
+          89925,
+          5969
+        ],
+        [
+          2328,
+          16540
+        ]
+      ]
+    },
+    {
+      "model": "Histogram Gradient Boosting",
+      "family": "boosting",
+      "config": "HistGradientBoostingClassifier(l2_regularization=1.0, learning_rate=0.07,\n                               max_depth=8, max_iter=90, max_leaf_nodes=25,\n                               random_state=43)",
+      "cv_macro_f1": 0.8899520024085364,
+      "cv_fold_scores": [
+        0.872217558102202,
+        0.9134903728348076,
+        0.8841480762885996
+      ],
+      "training_and_cv_seconds": 2.225958490999801,
+      "accuracy": 0.9361896795106394,
+      "macro_f1": 0.8834695338202991,
+      "precision": 0.8086403250815377,
+      "recall": 0.8015687937248251,
+      "log_loss": 0.15881393043109635,
+      "top1_accuracy": 0.806765305588958,
+      "candidate_miss_rate": 0.013541067600773782,
+      "adjacent_direct_continuity": 0.9018674478213109,
+      "inference_seconds": 0.216689240000278,
+      "tested_observations": 19127,
+      "confusion_matrix": [
+        [
+          92315,
+          3579
+        ],
+        [
+          3744,
+          15124
+        ]
+      ]
+    }
+  ],
+  "features": [
+    "distance_m",
+    "distance_rank",
+    "relative_distance_m",
+    "length_m",
+    "offset_fraction",
+    "dir_difference_rad",
+    "speed_mps",
+    "time_gap_s",
+    "move_m",
+    "log_out_degree",
+    "log_in_degree",
+    "near_start_m",
+    "near_end_m"
+  ]
+}
